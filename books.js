@@ -149,6 +149,6 @@ const SECTIONS = [
 { name: "Apk ဒေါင်းရန်", books: [
   { title: "တရား‌ကောင်းများ.apk", cover: "1SbrC4hyrQ1owFua2Wo6ydsCEIyobpPhB", file: "1b9Z_9itcx0J6HSNFkSrJmrDUHnfRs2f3", readText: "apk ပုံ", download: "https://drive.google.com/uc?2nload&id=1nsIq-pzc0eYvqR9cNOEN15MVs7yQk80K", author: "(For Android) မှ ဓမ္မပဒ" },
   { title: "ပိဋကတ်လမ်းညွှန်.apk", cover: "1Wo7hQAd9C1Ew6oLoPFv6_f_wa_x_Dmyj", file: "1mdlKilD1u62fkOWlcPP64q_i5Ajm8vk_", readText: "apk ပုံ", download: "https://drive.google.com/uc?export=download&id=1GsLgfvBVoE7xvIFxlnGxYQDGrmq_-Eqa", author: "(For Android)" },
-	{ title: "အဘိဓမ္မာလေ့ကျင့်ခန်း.apk", cover: "1Wo7hQAd9C1Ew6oLoPFv6_f_wa_x_Dmyj", file: "1mdlKilD1u62fkOWlcPP64q_i5Ajm8vk_", readText: "apk ပုံ", download: "https://github.com/kozay2061-cpu/Abhi-file-slip/releases/download/v.1.125/Ahb_Prit.apk", author: "(For Android)" },
+	{ title: "အဘိဓမ္မာလေ့ကျင့်ခန်း.apk", cover: "1eoY7JIcw5wiBVU9rK4RDDEkaGGCnwjL9", file: "1mdlKilD1u62fkOWlcPP64q_i5Ajm8vk_", readText: "apk ပုံ", download: "https://github.com/kozay2061-cpu/Abhi-file-slip/releases/download/v.1.125/Ahb_Prit.apk", author: "(For Android)" },
 ]},
 ];
