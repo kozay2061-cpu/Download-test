@@ -1,0 +1,211 @@
+* { box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0f0f13;
+            color: white;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* TikTok Profile Header ဒီဇိုင်း အသစ် */
+        .profile-header {
+            background-color: #1a1a24;
+            padding: 30px 20px;
+            border-bottom: 1px solid #2d2d3a;
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* အရာအားလုံးကို အလယ်တည့်တည့် ပို့ပေးမည် */
+            justify-content: center;
+            width: 100%;
+        }
+        
+        .profile-link {
+            text-decoration: none;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Link အတွင်းရှိ ပုံနှင့်စာများကို အလယ်ပို့မည် */
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            border: 3px solid #fe2c55;
+            object-fit: cover;
+            margin-bottom: 12px;
+        }
+
+        .profile-name {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .profile-username {
+            font-size: 15px;
+            color: #aaa;
+            margin-bottom: 15px;
+        }
+        
+        .stats-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            margin-bottom: 15px;
+            width: 100%;
+        }
+
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .stat-number {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .stat-label {
+            font-size: 16px;
+            color: #888;
+        }
+
+        .bio-text {
+            font-size: 15px;
+            max-width: 500px;
+            text-align: center;
+            color: #ddd;
+            line-height: 1.5;
+        }
+
+        /* Main Content */
+        .main-container {
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .search-box {
+            width: 100%;
+            max-width: 400px;
+            padding: 12px 18px;
+            margin: 15px 0 30px 0;
+            border: 1px solid #333;
+            border-radius: 25px;
+            font-size: 15px;
+            background-color: #1a1a24;
+            color: white;
+            outline: none;
+        }
+        .search-box:focus { border-color: #fe2c55; }
+
+        /* Book Grid Layout */
+        .book-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 20px;
+        }
+
+        .book-card {
+            background: #1a1a24;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #2a2a38;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s;
+        }
+        .book-card:hover { transform: translateY(-5px); }
+
+        .auto-cover {
+            min-height: 220px;
+            background: linear-gradient(135deg, #870000, #190a05); /* အနီရောင် Gradient */
+            color: white;
+            padding: 15px 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            word-break: break-word;
+        }
+
+        .auto-cover .title {
+            font-size: 15px; /* စာအုပ်အမည် စာလုံးအရွယ်အစား */
+            font-weight: bold;
+            line-height: 1.5; /* စာကြောင်းတစ်ကြောင်းနှင့်တစ်ကြောင်း အကွာအဝေး */
+            margin: 0;
+        }
+
+        .book-info {
+            padding: 12px;
+        }
+        .download-btn {
+            background-color: #1b69e8;
+            color: white;
+            padding: 8px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: block;
+            font-size: 14px;
+        }
+        .download-btn:hover { background-color: #e02648; }
+
+      .button-group {
+            display: flex;
+            justify-content: center; /* ခလုတ်များကို အလယ်ဗဟိုသို့ စုပေးမည် */
+            align-items: center;
+            gap: 8px;
+            padding: 10px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .preview-btn, .download-btn {
+            flex: 1; /* ၂ ခုရှိပါက နေရာတစ်ဝက်စီ အတိအကျ ညီတူမျှတူ ယူမည် */
+            max-width: 100px; /* ၁ ခုတည်းရှိလျှင်လည်း အရမ်းမကြီးသွားအောင် ၁၀၀px ထိသာ ထားမည် */
+            height: 32px; /* အမြင့်ကို ပုံသေသတ်မှတ်လိုက်သဖြင့် မြန်မာစာကြောင့် ပိုကြီးမနေတော့ပါ */
+            display: flex;
+            align-items: center;
+            justify-content: center; /* စာသားများကို ခလုတ်အလယ်တည့်တည့်သို့ ပို့မည် */
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 12px; /* စာလုံးအရွယ်အစားကို အနည်းငယ် သေးလိုက်ပါသည် */
+            font-weight: bold;
+            box-sizing: border-box;
+        }
+
+        .preview-btn {
+            background-color: #28a745; /* ဖတ်မည် (အစိမ်းရောင်) */
+        }
+
+        .download-btn {
+            background-color: #fe2c55; /* Download (အနီရောင်) */
+        }
+
+      .section-title-line {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #f1c40f; /* ရွှေဝါရောင် */
+    font-size: 22px;
+    font-weight: bold;
+    margin: 45px 15px 35px 15px;
+}
+
+.section-title-line::before,
+.section-title-line::after {
+    content: "";
+    flex: 1;
+    border-bottom: 2px solid #f1c40f; /* မျဉ်းအရောင် */
+    margin: 0 20px;
+    opacity: 0.4; /* မျဉ်းကို နည်းနည်း မှိန်ထားမည် */
+}
